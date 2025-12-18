@@ -75,7 +75,7 @@
     "regenerator-runtime": "^0.14.1",
     "sinon": "14.0.2",
     "slick-carousel": "1.6.0",
-    "storybook": "^7.0.0",
+    "storybook": "^7.6.21",
     "style-loader": "^4.0.0",
     "stylelint": "15.11.0",
     "stylelint-declaration-strict-value": "1.10.6",
